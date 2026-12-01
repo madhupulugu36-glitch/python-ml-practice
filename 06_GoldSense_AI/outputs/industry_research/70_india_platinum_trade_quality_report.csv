@@ -1,0 +1,10 @@
+Check,Status
+Expected six platinum HS codes,PASS
+Expected twelve trade records,PASS
+No duplicate HS code and trade type,PASS
+All units are KGS,PASS
+2025 reporting status recorded,PASS
+2026 reporting status recorded,PASS
+No-result export not converted to zero,PASS
+Uncertain export values preserved as missing,PASS
+Source and report date recorded,PASS

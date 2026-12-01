@@ -1,0 +1,55 @@
+TASK 77 - INDIA PLATINUM TRADE DATA VALIDATION
+============================================================
+Report date: 2026-12-01
+Source: Department of Commerce - TradeStat
+Unit: Kilograms (KGS)
+2025 status: Revised Final
+2026 status: Final
+
+Unique platinum HS codes: 6
+Trade records: 12
+Quality checks passed: 9
+Quality checks failed: 0
+
+IMPORTANT LIMITATIONS
+------------------------------------------------------------
+1. Figures are based on portal results supplied by the user.
+2. HS 71101119 export September 2026 quantity is unclear.
+3. HS 71101121 export September 2026 quantity is unclear.
+4. HS 71101129 exports returned no results.
+5. No-result records are not treated as zero.
+6. Net imports are calculated only where both quantities exist.
+7. Trade quantities are not equivalent to domestic consumption.
+8. April 2026 tariff-code/unit change warning must be retained.
+9. Export column alignment requires final review for two codes.
+
+NET IMPORT CALCULATION
+------------------------------------------------------------
+Net imports = Reported imports - Reported exports.
+
+Negative values indicate reported exports exceeded imports
+for the corresponding period. They do not represent negative
+domestic consumption or total domestic supply.
+
+CALCULATION STATUS
+------------------------------------------------------------
+ HS_Code                            Calculation_Status
+71101111            Calculated - all periods available
+71101119 Partially calculated - export data incomplete
+71101121 Partially calculated - export data incomplete
+71101129                   Pending - no export results
+71101910            Calculated - all periods available
+71101990            Calculated - all periods available
+
+DATA QUALITY RESULTS
+------------------------------------------------------------
+                                       Check Status
+              Expected six platinum HS codes   PASS
+               Expected twelve trade records   PASS
+         No duplicate HS code and trade type   PASS
+                           All units are KGS   PASS
+              2025 reporting status recorded   PASS
+              2026 reporting status recorded   PASS
+      No-result export not converted to zero   PASS
+Uncertain export values preserved as missing   PASS
+             Source and report date recorded   PASS

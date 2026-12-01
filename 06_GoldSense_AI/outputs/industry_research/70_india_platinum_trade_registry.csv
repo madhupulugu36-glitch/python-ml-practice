@@ -1,0 +1,13 @@
+HS_Code,Trade_Type,Sep_2025_KG,Sep_2026_KG,Apr_Sep_2025_KG,Apr_Sep_2026_KG,Validation_Notes,Report_Date,Unit,2025_Status,2026_Status,Source,Source_URL
+71101111,Imports,111.0,44.0,798.0,274.0,Confirmed from user-provided TradeStat result,2026-12-01,KGS,Revised Final,Final,Department of Commerce - TradeStat,https://tradestat.commerce.gov.in/meidb/
+71101111,Exports,0.0,0.0,93.0,41.0,Confirmed from user-provided TradeStat result,2026-12-01,KGS,Revised Final,Final,Department of Commerce - TradeStat,https://tradestat.commerce.gov.in/meidb/
+71101119,Imports,17.0,1.0,2067.0,62.0,Confirmed from user-provided TradeStat result,2026-12-01,KGS,Revised Final,Final,Department of Commerce - TradeStat,https://tradestat.commerce.gov.in/meidb/
+71101119,Exports,7.0,,30.0,105.0,September 2026 quantity unclear; reported growth -22%; verify,2026-12-01,KGS,Revised Final,Final,Department of Commerce - TradeStat,https://tradestat.commerce.gov.in/meidb/
+71101121,Imports,0.0,255.0,100.0,1293.0,Confirmed after user correction,2026-12-01,KGS,Revised Final,Final,Department of Commerce - TradeStat,https://tradestat.commerce.gov.in/meidb/
+71101121,Exports,150.0,,150.0,83.0,September 2026 quantity unclear; verify original portal table,2026-12-01,KGS,Revised Final,Final,Department of Commerce - TradeStat,https://tradestat.commerce.gov.in/meidb/
+71101129,Imports,0.0,0.0,170.0,0.0,Confirmed after user correction,2026-12-01,KGS,Revised Final,Final,Department of Commerce - TradeStat,https://tradestat.commerce.gov.in/meidb/
+71101129,Exports,,,,,No results returned by TradeStat; not treated as zero,2026-12-01,KGS,Revised Final,Final,Department of Commerce - TradeStat,https://tradestat.commerce.gov.in/meidb/
+71101910,Imports,19.0,72.0,159.0,169.0,Confirmed from user-provided TradeStat result,2026-12-01,KGS,Revised Final,Final,Department of Commerce - TradeStat,https://tradestat.commerce.gov.in/meidb/
+71101910,Exports,0.0,0.0,390.0,6.0,Confirmed from user-provided TradeStat result,2026-12-01,KGS,Revised Final,Final,Department of Commerce - TradeStat,https://tradestat.commerce.gov.in/meidb/
+71101990,Imports,16.0,163.0,225.0,288.0,Confirmed from user-provided TradeStat result,2026-12-01,KGS,Revised Final,Final,Department of Commerce - TradeStat,https://tradestat.commerce.gov.in/meidb/
+71101990,Exports,6.0,12.0,120.0,76.0,Confirmed from user-provided TradeStat result,2026-12-01,KGS,Revised Final,Final,Department of Commerce - TradeStat,https://tradestat.commerce.gov.in/meidb/
