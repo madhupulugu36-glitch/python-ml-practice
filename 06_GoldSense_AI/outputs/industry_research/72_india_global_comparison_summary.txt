@@ -1,0 +1,67 @@
+TASK 79 - INDIA VS GLOBAL INDUSTRY COMPARISON
+======================================================================
+Report date: 2026-12-01
+Primary comparison year: 2025
+
+1. GOLD INDUSTRY COMPARISON
+----------------------------------------------------------------------
+Jewellery demand:
+India: 430.5 tonnes
+Global: 1,542.3 tonnes
+
+Bar and coin demand:
+India: 280.4 tonnes
+Global: 1,374.1 tonnes
+
+Source: World Gold Council, Full Year 2025
+
+2. PLATINUM GLOBAL INDUSTRY MIX
+----------------------------------------------------------------------
+Automotive: 36-44%
+Industrial: 23-35%
+Jewellery: 24-30%
+Investment: -8% to 14%
+
+Period: 2021-2025 ranges
+These are separate five-year ranges, not one-year market shares.
+Investment represents net investment and may be negative.
+Source: World Platinum Investment Council
+
+3. INDIA-SPECIFIC PLATINUM DATA
+----------------------------------------------------------------------
+India-specific sector demand shares are not established in this task.
+Global platinum shares must not be presented as Indian shares.
+Official Indian trade imports and exports are not equivalent to
+domestic consumption or final industry demand.
+
+4. INDUSTRIAL APPLICATION CATEGORIES
+----------------------------------------------------------------------
+Platinum categories covered by global evidence:
+Chemical, Petroleum, Electrical, Glass, Medical, Hydrogen and other
+
+5. RESEARCH LIMITATIONS
+----------------------------------------------------------------------
+1. Gold figures are 2025 annual demand estimates.
+2. Platinum percentages are global 2021-2025 ranges.
+3. India-specific platinum sector quantities remain unverified.
+4. Gold and platinum demand categories are not interchangeable.
+5. Correlation or industry relevance does not establish price causation.
+
+6. QUALITY CHECKS
+----------------------------------------------------------------------
+Passed: 8
+Failed: 0
+PASS - Gold jewellery India and global values recorded: 2025 values captured from World Gold Council
+PASS - Gold bar and coin India and global values recorded: 2025 values captured using matching bar and coin definitions
+PASS - Gold comparison definitions match: Both India and global figures use matching demand categories
+PASS - Platinum industry categories included: Automotive, industrial, jewellery and investment recorded
+PASS - Platinum India values not fabricated: Unavailable India-specific platinum shares remain blank
+PASS - Global platinum ranges recorded: Global ranges linked to WPIC demand drivers
+PASS - Sources recorded: Each evidence row has at least one source
+PASS - No unsupported India-global comparison: Unverified India values are not compared with global values
+
+7. OUTPUT FILES
+----------------------------------------------------------------------
+72_india_global_industry_comparison.csv
+72_india_global_evidence_quality_report.csv
+72_india_global_comparison_summary.txt

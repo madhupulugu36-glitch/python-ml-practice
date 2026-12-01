@@ -1,0 +1,9 @@
+﻿Check,Status,Details
+Gold jewellery India and global values recorded,PASS,2025 values captured from World Gold Council
+Gold bar and coin India and global values recorded,PASS,2025 values captured using matching bar and coin definitions
+Gold comparison definitions match,PASS,Both India and global figures use matching demand categories
+Platinum industry categories included,PASS,"Automotive, industrial, jewellery and investment recorded"
+Platinum India values not fabricated,PASS,Unavailable India-specific platinum shares remain blank
+Global platinum ranges recorded,PASS,Global ranges linked to WPIC demand drivers
+Sources recorded,PASS,Each evidence row has at least one source
+No unsupported India-global comparison,PASS,Unverified India values are not compared with global values
