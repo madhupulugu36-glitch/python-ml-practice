@@ -1,0 +1,57 @@
+TASK 80 - INDIA GOLD INDUSTRY DEMAND & USAGE ANALYSIS
+====================================================
+Report date: 2026-12-01
+
+EVIDENCE REGISTER
+-----------------
+Total records: 10
+India-specific gold records: 10
+Numeric values recorded: 8
+Records with no numeric value: 2
+
+IMPORTANT VERIFIED FINDINGS
+---------------------------
+India gold jewellery demand, CY2025: 430.5 tonnes
+India gold bars and coins demand, CY2025: 280.4 tonnes
+
+Q1 2026 INDIA FINDINGS
+----------------------
+Net gold recycling (scrap supply): 31.2 tonnes
+Industrial gold demand: 2 tonnes
+Net bullion imports: 186 tonnes
+Old-gold exchange: 40-60% of retailer jewellery transactions
+CPCB recyclers claiming gold recovery facilities: 11
+
+DOMESTIC PRODUCTION - FY2023-24
+-------------------------------
+IBM primary gold production: 1,603 kg
+IBM total gold bullion production: 16,639 kg
+
+INTERPRETATION RULES
+--------------------
+1. Jewellery demand is not manufacturing output.
+2. Bars and coins demand is not total private gold holdings.
+3. Old-gold exchange transaction share is not recycling tonnage.
+4. Q1 recycling supply is not an annual recycling estimate.
+5. Recycler capability is not actual recovered gold quantity.
+6. Industrial demand does not separately quantify electronics or medical use.
+7. Primary mine production differs from total bullion production.
+8. Bullion production is not domestic consumption.
+9. Net bullion imports are not a complete annual import-dependence measure.
+10. Aggregate gems and jewellery trade is not gold-only trade.
+11. No unsupported India-specific electronics or medical demand quantity
+    is included.
+
+QUALITY CHECKS
+--------------
+Passed: 8
+Failed: 0
+
+India-specific electronics-only and medical-only gold demand:
+NOT ESTABLISHED in this evidence register.
+
+Annual gold recycling tonnage:
+NOT ESTABLISHED. Q1 2026 net recycling supply is documented separately.
+
+Annual India gold import dependence:
+NOT ESTABLISHED. Requires a full validated supply-demand reconciliation.

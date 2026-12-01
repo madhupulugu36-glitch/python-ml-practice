@@ -1,0 +1,9 @@
+﻿Check,Status,Details
+Evidence IDs unique,PASS,"Records=10, unique IDs=10"
+All sources recorded,PASS,Every evidence record has a source.
+All URLs recorded,PASS,Every evidence record has an HTTPS source URL.
+India-specific geographic scope,PASS,All records explicitly identify India.
+No unsupported values inserted,PASS,Old-gold transaction share and GJEPC source availability are not converted into tonnage.
+IBM measures separated,PASS,Primary production and total bullion production remain separate measures.
+Limitations recorded,PASS,Every record contains an interpretation limitation.
+No platinum evidence misclassified,PASS,This task contains India-specific gold evidence only.
