@@ -1,0 +1,11 @@
+Check,Status,Details
+Exactly six platinum HS codes,PASS,Found 6 codes
+All HS codes contain eight digits,PASS,Eight-digit validation
+No duplicate HS codes,PASS,Uniqueness check
+All six portal descriptions recorded,PASS,Exact displayed descriptions preserved
+All six portal units recorded,PASS,KG/KGS values captured
+All units normalize to kilograms,PASS,KG and KGS treated as equivalent kilogram labels
+All six trade records contain numeric quantities,PASS,All four period values recorded for six codes
+Task 77 comparison retained,PASS,Earlier observations preserved
+71101129 discrepancy identified,PASS,107 KG current portal observation versus 170 KG Task 77 record
+Policy and trade data stored separately,PASS,Separate policy and quantity registers

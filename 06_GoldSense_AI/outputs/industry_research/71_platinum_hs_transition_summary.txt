@@ -1,0 +1,106 @@
+TASK 78 - PLATINUM HS-CODE TRANSITION AUDIT
+====================================================================
+Report date: 2026-12-01
+TradeStat observation period: September 2025 and 2026
+Cumulative period: April-September 2025 and 2026
+Quantity unit: KG/KGS (kilograms)
+
+1. SIX-CODE PORTAL OBSERVATIONS
+--------------------------------------------------------------------
+
+HS Code: 71101111
+Description: CONTAINING 99.0 PERCENT OR MORE BY WEIGHT OF PLATINUM
+Unit: KG
+Sep 2025 R: 111
+Sep 2026 F: 44
+Apr-Sep 2025 R: 798
+Apr-Sep 2026 F: 274
+
+HS Code: 71101119
+Description: OTHERS-OF-PLATINUM UNWROUGHT OR IN POWDER FORM
+Unit: KGS
+Sep 2025 R: 17
+Sep 2026 F: 1
+Apr-Sep 2025 R: 2067
+Apr-Sep 2026 F: 62
+
+HS Code: 71101121
+Description: CONTAINING 99.0 PERCENT OR MORE BY WEIGHT OF PLATINUM
+Unit: KGS
+Sep 2025 R: 0
+Sep 2026 F: 255
+Apr-Sep 2025 R: 100
+Apr-Sep 2026 F: 1293
+
+HS Code: 71101129
+Description: OTHERS-OF-PLATINUM UNWROUGHT OR IN POWDER FORM
+Unit: KGS
+Sep 2025 R: 0
+Sep 2026 F: 0
+Apr-Sep 2025 R: 107
+Apr-Sep 2026 F: 0
+
+HS Code: 71101910
+Description: CONTAINING 99.0 PERCENT OR MORE BY WEIGHT OF PLATINUM
+Unit: KGS
+Sep 2025 R: 19
+Sep 2026 F: 72
+Apr-Sep 2025 R: 159
+Apr-Sep 2026 F: 169
+
+HS Code: 71101990
+Description: OTHERS-OF-PLATINUM IN OTHER FORMS
+Unit: KGS
+Sep 2025 R: 16
+Sep 2026 F: 163
+Apr-Sep 2025 R: 225
+Apr-Sep 2026 F: 288
+
+
+2. HISTORICAL RECONCILIATION
+--------------------------------------------------------------------
+HS 71101129: Task 77 = 170 KG; Task 78 = 107 KG; Difference = -63 KG.
+
+Both observations are preserved. Do not overwrite either value until reconciled.
+
+3. UNIT REVIEW
+--------------------------------------------------------------------
+Task 77 displayed KGS. Task 78 displays KG for 71101111 and KGS for the other five codes.
+KG and KGS are equivalent kilogram labels. No measurement-scale difference is indicated by these labels.
+This does not independently prove that the official tariff unit remained unchanged across April 2026.
+
+4. CLASSIFICATION REVIEW
+--------------------------------------------------------------------
+Exact current portal descriptions have been captured.
+Official pre-April and post-April tariff schedule comparison is still pending.
+Some portal descriptions omit product-form details found in the previously recorded descriptions. These differences must be checked against official schedules.
+
+5. IMPORT POLICY REVIEW
+--------------------------------------------------------------------
+DGFT Notification No. 03/2026-27 is recorded separately.
+Verified policy change: HS codes 71101119, 71101129 and 71101990 changed from Restricted to Free, subject to the stated platinum-alloy condition and applicable exemptions.
+The other three codes (71101111, 71101121 and 71101910) remain pending verification against the applicable official tariff schedule.
+
+6. QUALITY CHECKS
+--------------------------------------------------------------------
+Passed: 10
+Failed: 0
+PASS - Exactly six platinum HS codes: Found 6 codes
+PASS - All HS codes contain eight digits: Eight-digit validation
+PASS - No duplicate HS codes: Uniqueness check
+PASS - All six portal descriptions recorded: Exact displayed descriptions preserved
+PASS - All six portal units recorded: KG/KGS values captured
+PASS - All units normalize to kilograms: KG and KGS treated as equivalent kilogram labels
+PASS - All six trade records contain numeric quantities: All four period values recorded for six codes
+PASS - Task 77 comparison retained: Earlier observations preserved
+PASS - 71101129 discrepancy identified: 107 KG current portal observation versus 170 KG Task 77 record
+PASS - Policy and trade data stored separately: Separate policy and quantity registers
+
+7. LIMITATIONS
+--------------------------------------------------------------------
+1. Portal results were transcribed from user-observed TradeStat screens.
+2. The 71101129 historical discrepancy remains unresolved.
+3. KG/KGS label equivalence does not replace official tariff-unit verification.
+4. Official pre/post tariff descriptions remain to be compared.
+5. Imports are not equivalent to domestic consumption or demand.
+6. Trade values do not independently explain price changes.
