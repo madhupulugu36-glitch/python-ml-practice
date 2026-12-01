@@ -1,0 +1,8 @@
+﻿Check_Name,Status,Details
+Original source registry loaded,PASS,Registered sources: 18
+Three evidence records created,PASS,Evidence records: 3
+Evidence source IDs exist in registry,PASS,"Evidence source IDs: ['SRC-001', 'SRC-002', 'SRC-003']"
+No duplicate evidence source IDs,PASS,Unique evidence IDs: 3
+No missing essential evidence fields,PASS,Essential evidence fields checked
+PGM grouping limitation recorded,PASS,USGS grouped PGM limitation recorded
+No source marked as Indian platinum demand proof,PASS,No unsupported India-specific platinum claim

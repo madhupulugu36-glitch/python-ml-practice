@@ -1,0 +1,7 @@
+﻿Check_Name,Status,Details
+Industry inventory count,PASS,Expected 11; found 11
+Unique industry IDs,PASS,Unique IDs: 11
+Unique supply activity IDs,PASS,Unique IDs: 6
+Missing industry values,PASS,Missing cells: 0
+Missing supply-chain values,PASS,Missing cells: 0
+Gold and platinum applications present,PASS,Both metal application fields populated

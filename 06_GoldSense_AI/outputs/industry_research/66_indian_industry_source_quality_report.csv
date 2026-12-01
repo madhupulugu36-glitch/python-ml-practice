@@ -1,0 +1,9 @@
+﻿Check_Name,Status,Details
+Original registry contains 18 sources,PASS,Sources: 18
+Three Indian evidence records created,PASS,Records: 3
+Evidence source IDs exist in registry,PASS,"Evidence IDs: ['SRC-004', 'SRC-006', 'SRC-014']"
+No duplicate evidence source IDs,PASS,Unique IDs: 3
+No missing essential evidence fields,PASS,Essential fields checked
+IBM production measures distinguished,PASS,Primary gold and total bullion production distinguished
+RBI holding scope distinguished,PASS,Central-bank reserves not treated as household demand
+BIS platinum limitation recorded,PASS,No unsupported platinum hallmarking claim

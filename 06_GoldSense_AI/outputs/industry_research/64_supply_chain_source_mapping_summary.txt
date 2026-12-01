@@ -1,0 +1,28 @@
+GOLDSENSE AI - TASK 76
+SUPPLY-CHAIN SOURCE MAPPING
+=================================================================
+
+Supply-chain activities: 6
+Registered candidate sources: 18
+Supply-chain source mappings: 24
+
+IBJA is included as a candidate source only.
+Its public rates, historical availability and reuse permissions
+must be checked independently.
+
+All mappings are research candidates, not verified evidence.
+
+QUALITY CHECKS:
+Six supply-chain activities loaded: PASS - Activities: 6
+Unique activity IDs: PASS - Unique activity IDs: 6
+Unique source IDs in expanded registry: PASS - Unique source IDs: 18
+All mapping activity IDs valid: PASS - Mapping rows: 24
+All mapping source IDs valid: PASS - Every mapping source exists in registry
+No duplicate activity-source pairs: PASS - Duplicates: 0
+All activities have candidate sources: PASS - Mapped activities: 6
+IBJA source marked pending: PASS - IBJA is not labelled as verified
+
+ALL STRUCTURAL CHECKS PASSED: True
+
+Do not infer actual metal demand from general industry data.
+Verify source period, metal, units, methodology and geography.

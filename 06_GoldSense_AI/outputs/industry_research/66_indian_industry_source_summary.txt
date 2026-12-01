@@ -1,0 +1,31 @@
+GOLDSENSE AI - TASK 76
+INDIAN INDUSTRY SOURCE VALIDATION
+=================================================================
+
+Registered candidate sources: 18
+Indian sources with evidence recorded: 3
+
+VALIDATED SOURCE SCOPE:
+SRC-004: IBM - Indian primary gold and bullion production
+SRC-006: RBI - central-bank gold holdings
+SRC-014: BIS - gold and silver hallmarking scope
+
+IMPORTANT LIMITATIONS:
+1. Primary gold production differs from total gold bullion production.
+2. RBI gold holdings do not represent household gold demand.
+3. BIS hallmarking guidance identifies gold and silver, not platinum.
+4. No Indian platinum demand quantity is established by these records.
+
+QUALITY CHECKS:
+Original registry contains 18 sources: PASS - Sources: 18
+Three Indian evidence records created: PASS - Records: 3
+Evidence source IDs exist in registry: PASS - Evidence IDs: ['SRC-004', 'SRC-006', 'SRC-014']
+No duplicate evidence source IDs: PASS - Unique IDs: 3
+No missing essential evidence fields: PASS - Essential fields checked
+IBM production measures distinguished: PASS - Primary gold and total bullion production distinguished
+RBI holding scope distinguished: PASS - Central-bank reserves not treated as household demand
+BIS platinum limitation recorded: PASS - No unsupported platinum hallmarking claim
+
+ALL CHECKS PASSED: True
+
+NEXT: Validate trade codes and industry-specific Indian evidence.

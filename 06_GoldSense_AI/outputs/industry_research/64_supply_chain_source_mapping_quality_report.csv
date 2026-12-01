@@ -1,0 +1,9 @@
+﻿Check_Name,Status,Details
+Six supply-chain activities loaded,PASS,Activities: 6
+Unique activity IDs,PASS,Unique activity IDs: 6
+Unique source IDs in expanded registry,PASS,Unique source IDs: 18
+All mapping activity IDs valid,PASS,Mapping rows: 24
+All mapping source IDs valid,PASS,Every mapping source exists in registry
+No duplicate activity-source pairs,PASS,Duplicates: 0
+All activities have candidate sources,PASS,Mapped activities: 6
+IBJA source marked pending,PASS,IBJA is not labelled as verified

@@ -1,0 +1,9 @@
+﻿Check_Name,Status,Details
+Industry inventory loaded,PASS,Industry rows: 11
+Unique source IDs,PASS,Unique sources: 17
+Unique source names,PASS,Unique names: 17
+No missing source fields,PASS,Missing cells: 0
+Valid source mapping IDs,PASS,Mapping rows: 34
+No duplicate industry-source mappings,PASS,Duplicate mappings: 0
+All industries have candidate sources,PASS,Mapped industries: 11
+All candidate sources marked pending,PASS,No source is incorrectly labelled verified

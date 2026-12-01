@@ -1,0 +1,17 @@
+GOLDSENSE AI - TASK 76
+CORRECTED INDIAN PRECIOUS METALS TRADE REGISTRY V2
+=================================================================
+Total registry records: 15
+Gold-specific records: 5
+Platinum-specific records: 6
+PGM-group records: 1
+Policy notifications recorded: 2
+Quality checks passed: 9
+Quality checks failed: 0
+
+IMPORTANT LIMITATIONS:
+2025 tariff and policy notifications are historical evidence.
+DGFT issued a subsequent Chapter 71 amendment in April 2026.
+Current consolidated policy status must be checked separately.
+Scrap and jewellery items need detailed description verification.
+Do not use this registry alone to calculate trade volumes.

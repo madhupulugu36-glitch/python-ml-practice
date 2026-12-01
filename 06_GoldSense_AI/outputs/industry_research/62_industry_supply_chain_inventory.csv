@@ -1,0 +1,7 @@
+﻿Activity_ID,Activity,Category,Description,India_Relevance,Potential_Free_Source
+SUP-001,Mining and Extraction,Supply Chain,Extraction of gold and platinum-bearing ores,To be validated,Indian Bureau of Mines; USGS
+SUP-002,Refining and Purification,Supply Chain,"Processing, refining and purification of precious metals",To be validated,BIS; Indian Bureau of Mines; industry publications
+SUP-003,Recycling and Recovery,Supply Chain,"Recovery of precious metals from jewellery, scrap and industrial waste",To be validated,CPCB; USGS; World Gold Council
+SUP-004,Imports and Exports,Supply Chain,International trade and domestic supply of gold and platinum,High,DGCI&S; Ministry of Commerce and Industry
+SUP-005,Bullion Trading and Distribution,Supply Chain,"Bullion trading, wholesale distribution and market supply",High,RBI; IBJA; World Gold Council
+SUP-006,Jewellery Manufacturing,Supply Chain,"Design, processing and manufacturing of gold and platinum jewellery",High,GJEPC; World Gold Council; industry publications

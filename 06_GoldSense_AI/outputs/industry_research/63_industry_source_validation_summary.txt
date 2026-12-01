@@ -1,0 +1,33 @@
+GOLDSENSE AI - TASK 76
+INDUSTRY SOURCE VALIDATION REGISTRY
+=================================================================
+
+Industries covered: 11
+Candidate sources registered: 17
+Industry-source mappings: 34
+
+IMPORTANT:
+All registered sources are candidates, not verified evidence.
+Official URLs are starting points and must be checked.
+Source publication, date, metal coverage and methodology
+must be verified before using any statistic in the research.
+
+Do not treat global demand as Indian demand.
+Do not combine platinum with other PGMs unless the source
+clearly separates platinum quantities.
+Do not infer metal consumption from general industry output.
+
+QUALITY CHECKS:
+Industry inventory loaded: PASS - Industry rows: 11
+Unique source IDs: PASS - Unique sources: 17
+Unique source names: PASS - Unique names: 17
+No missing source fields: PASS - Missing cells: 0
+Valid source mapping IDs: PASS - Mapping rows: 34
+No duplicate industry-source mappings: PASS - Duplicate mappings: 0
+All industries have candidate sources: PASS - Mapped industries: 11
+All candidate sources marked pending: PASS - No source is incorrectly labelled verified
+
+ALL STRUCTURAL CHECKS PASSED: True
+
+This registry validates structure and candidate mappings only.
+It does not validate the factual accuracy of industry applications.

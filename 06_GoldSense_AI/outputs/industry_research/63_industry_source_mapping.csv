@@ -1,0 +1,35 @@
+﻿Industry_ID,Source_ID,Research_Purpose
+IND-001,SRC-001,Gold and platinum jewellery demand
+IND-001,SRC-002,Platinum jewellery demand
+IND-001,SRC-016,Indian jewellery manufacturing and exports
+IND-001,SRC-017,Indian gold jewellery market
+IND-002,SRC-001,Gold investment demand
+IND-002,SRC-002,Platinum investment demand
+IND-002,SRC-006,Indian official gold reserves and financial context
+IND-003,SRC-001,Gold electronics applications
+IND-003,SRC-002,Platinum industrial applications
+IND-003,SRC-007,Indian electronics and semiconductor context
+IND-003,SRC-003,Global metal applications
+IND-004,SRC-002,Platinum automotive demand
+IND-004,SRC-008,Indian vehicle production and industry context
+IND-004,SRC-003,Global platinum automotive applications
+IND-005,SRC-002,Platinum chemical catalyst applications
+IND-005,SRC-003,Global platinum applications
+IND-005,SRC-009,Indian chemicals and petrochemicals context
+IND-006,SRC-002,Platinum glass and fiberglass applications
+IND-006,SRC-003,Global platinum applications
+IND-007,SRC-001,Gold medical and technology applications
+IND-007,SRC-002,Platinum medical applications
+IND-007,SRC-003,Global metal applications
+IND-008,SRC-003,Precious-metal catalyst applications
+IND-008,SRC-009,Indian pharmaceutical industry context
+IND-009,SRC-002,Platinum hydrogen and fuel-cell applications
+IND-009,SRC-011,Indian hydrogen policy and projects
+IND-009,SRC-003,Global platinum applications
+IND-010,SRC-012,Indian defence research context
+IND-010,SRC-013,Indian space research context
+IND-010,SRC-003,Global metal applications
+IND-011,SRC-001,Gold industrial applications
+IND-011,SRC-002,Platinum industrial applications
+IND-011,SRC-003,Global metal applications
+IND-011,SRC-014,Indian standards and material specifications

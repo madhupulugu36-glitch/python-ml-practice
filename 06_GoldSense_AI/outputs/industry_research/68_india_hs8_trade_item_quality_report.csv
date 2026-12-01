@@ -1,0 +1,9 @@
+Check_Name,Status,Details
+Trade item records created,PASS,Records: 12
+Trade codes unique,PASS,Unique codes: 12
+Gold-specific items recorded,PASS,Gold records: 4
+Platinum-specific items recorded,PASS,Platinum records: 6
+PGM grouping not treated as platinum,PASS,Platinum-specific items kept separate
+Jewellery limitation recorded,PASS,Jewellery metal separation pending
+Scrap limitation recorded,PASS,Mixed scrap not classified as pure metal
+Official source URLs recorded,PASS,HTTPS evidence references present

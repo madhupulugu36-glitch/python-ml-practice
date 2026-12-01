@@ -1,0 +1,34 @@
+GOLDSENSE AI - TASK 76
+PRECIOUS METALS TRADE-CODE VALIDATION
+=================================================================
+
+Candidate trade headings: 4
+DGFT policy notifications: 2
+
+CANDIDATE HEADINGS:
+7108 - Gold
+7110 - Platinum-group metals
+7113 - Precious-metal jewellery
+7112 - Precious-metal waste and scrap
+
+IMPORTANT LIMITATIONS:
+1. These are candidate HS headings, not a completed 8-digit code list.
+2. Heading 7110 includes multiple platinum-group metals.
+3. Jewellery metal separation requires tariff-item review.
+4. Scrap quantities do not directly measure recovered metal.
+5. Check the latest DGFT import and export schedules before analysis.
+6. Trade quantities are not equivalent to domestic consumption.
+
+QUALITY CHECKS:
+Four candidate trade headings recorded: PASS - Headings: 4
+Unique trade-code records: PASS - Unique codes: 4
+All records have metal classifications: PASS - Metal classifications present
+All records have limitations: PASS - Limitations recorded
+PGM grouping limitation recorded: PASS - PGM grouping distinguished from platinum-only trade
+Jewellery metal separation limitation recorded: PASS - Jewellery metal separation limitation recorded
+Two 2026 DGFT policy notifications recorded: PASS - Notifications: 2
+All codes marked as candidate pending detailed validation: PASS - No heading incorrectly marked fully validated
+
+ALL CHECKS PASSED: True
+
+NEXT: Verify current 8-digit Indian tariff items and trade units.

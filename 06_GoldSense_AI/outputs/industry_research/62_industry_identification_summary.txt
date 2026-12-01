@@ -1,0 +1,46 @@
+GOLDSENSE AI
+TASK 76 - INDUSTRY IDENTIFICATION AND CLASSIFICATION
+=================================================================
+
+Identified end-use industries: 11
+Supply-chain activities: 6
+
+INDUSTRY CATEGORY SUMMARY
+-----------------------------------------------------------------
+                      Main_Category  Industry_Count                                                                                                                                             Industries
+      Consumer and Financial Demand               2                                                                                                 Jewellery and Luxury; Investment and Financial Markets
+ Healthcare and Advanced Technology               4                                                 Healthcare and Medical Devices; Pharmaceuticals; Energy and Hydrogen Technology; Aerospace and Defence
+Industrial and Manufacturing Demand               5 Electronics and Semiconductors; Automotive; Chemicals and Petrochemicals; Glass and Fibreglass Manufacturing; Industrial Equipment and Instrumentation
+
+INDUSTRY INVENTORY
+-----------------------------------------------------------------
+IND-001 | Jewellery and Luxury | Consumer and Financial Demand
+IND-002 | Investment and Financial Markets | Consumer and Financial Demand
+IND-003 | Electronics and Semiconductors | Industrial and Manufacturing Demand
+IND-004 | Automotive | Industrial and Manufacturing Demand
+IND-005 | Chemicals and Petrochemicals | Industrial and Manufacturing Demand
+IND-006 | Glass and Fibreglass Manufacturing | Industrial and Manufacturing Demand
+IND-007 | Healthcare and Medical Devices | Healthcare and Advanced Technology
+IND-008 | Pharmaceuticals | Healthcare and Advanced Technology
+IND-009 | Energy and Hydrogen Technology | Healthcare and Advanced Technology
+IND-010 | Aerospace and Defence | Healthcare and Advanced Technology
+IND-011 | Industrial Equipment and Instrumentation | Industrial and Manufacturing Demand
+
+RESEARCH LIMITATIONS
+-----------------------------------------------------------------
+This is a preliminary industry identification inventory.
+Relevance levels are qualitative research priorities, not measured demand shares.
+Applications require source-level verification.
+Do not interpret global demand as Indian demand.
+Do not combine platinum with other platinum-group metals.
+No unsupported demand quantities or causal claims are made.
+
+QUALITY CHECKS
+-----------------------------------------------------------------
+                            Check_Name Status                                 Details
+              Industry inventory count   PASS                   Expected 11; found 11
+                   Unique industry IDs   PASS                          Unique IDs: 11
+            Unique supply activity IDs   PASS                           Unique IDs: 6
+               Missing industry values   PASS                        Missing cells: 0
+           Missing supply-chain values   PASS                        Missing cells: 0
+Gold and platinum applications present   PASS Both metal application fields populated

@@ -1,0 +1,9 @@
+﻿Check_Name,Status,Details
+Four candidate trade headings recorded,PASS,Headings: 4
+Unique trade-code records,PASS,Unique codes: 4
+All records have metal classifications,PASS,Metal classifications present
+All records have limitations,PASS,Limitations recorded
+PGM grouping limitation recorded,PASS,PGM grouping distinguished from platinum-only trade
+Jewellery metal separation limitation recorded,PASS,Jewellery metal separation limitation recorded
+Two 2026 DGFT policy notifications recorded,PASS,Notifications: 2
+All codes marked as candidate pending detailed validation,PASS,No heading incorrectly marked fully validated

@@ -1,0 +1,10 @@
+Check_Name,Status,Details
+Registry contains records,PASS,15
+Trade codes are unique,PASS,15
+Gold tariff items recorded,PASS,5
+Six platinum items recorded,PASS,6
+PGM scrap is not labelled platinum-only,PASS,PGM grouping preserved
+Jewellery separation limitation recorded,PASS,Limitation preserved
+Policy events are separate,PASS,2
+All evidence URLs use HTTPS,PASS,HTTPS URLs present
+No tariff item marked fully current without review,PASS,Current consolidated schedule still requires review
