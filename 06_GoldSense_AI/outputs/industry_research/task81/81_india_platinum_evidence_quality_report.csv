@@ -1,0 +1,12 @@
+﻿Check,Status,Details
+Unique evidence IDs,PASS,13 unique IDs
+All source names recorded,PASS,Every record has a source name
+All source URLs recorded,PASS,Every record has a source URL
+India geographic scope,PASS,All records identify India as geographic scope
+No unsupported numeric values,PASS,Qualitative records do not contain invented numeric values
+PGM group distinguished from platinum,PASS,Other PGMs and combined PGM resources are separately classified
+Limitations recorded,PASS,Every record contains an interpretation limitation
+No missing evidence IDs,PASS,All records have evidence identifiers
+Platinum powder category overlap flagged,PASS,"Relationship between 250 kg and 5,318 kg is unconfirmed"
+Three new industry evidence records present,PASS,"Automotive recycling, industrial recovery and fuel-cell R&D records exist"
+New research records contain no invented quantities,PASS,New research records contain no unsupported numeric values

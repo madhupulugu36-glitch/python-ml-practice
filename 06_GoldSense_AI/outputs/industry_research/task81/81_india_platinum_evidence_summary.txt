@@ -1,0 +1,88 @@
+TASK 81 - INDIA PLATINUM INDUSTRY DEMAND & USAGE ANALYSIS
+=========================================================
+
+Report date: 2026-12-01
+Evidence records: 13
+India-specific records: 13
+
+KEY EVIDENCE
+
+1. JEWELLERY
+2025 platinum jewellery fabrication: 280,000 ounces (as reported).
+Reported growth: 4%.
+PGI retail partners reported domestic sales growth of 10-15%.
+
+Important: fabrication is not identical to domestic consumption.
+
+2. IMPORTS AND SUPPLY - FY 2023-24
+Platinum powder, unwrought and other forms: 5,318 kg.
+Other platinum-group metals: 5,092 kg.
+Platinum-clad base/precious metals: 9,315 kg.
+Platinum powder imports: 250 kg.
+
+Important:
+- The relationship between 250 kg and 5,318 kg is unconfirmed.
+- Do not assume the 250 kg is included in or additional to 5,318 kg.
+- Do not add overlapping categories without checking the source tables.
+
+
+3. MINERAL RESOURCES
+Combined PGM resources: 20.92 tonnes as of 1 April 2020.
+This is not a platinum-only resource or production figure.
+
+4. INDUSTRIAL APPLICATIONS
+IBM identifies PGM applications in automotive catalysts,
+electronics, medical and industrial sectors.
+
+Platinum-specific demand by individual Indian industry
+has not yet been quantified in this evidence register.
+
+5. MEDICAL AND ELECTRONICS
+Qualitative applications are recorded.
+No unsupported India-specific platinum demand values added.
+
+6. OVERALL DEMAND
+NITI Aayog identifies domestic jewellery demand as a major
+driver of India's platinum demand.
+
+7. RECYCLING AND TECHNOLOGY DEVELOPMENT
+- Government-supported research on spent automotive catalyst recovery.
+- CPCB-documented precious-metal recovery processes.
+- ARCI indigenous platinum-based fuel-cell electrocatalyst development.
+
+Important: These records establish research and technical capabilities,
+not commercial recovery volumes or measured platinum consumption.
+
+RESEARCH LIMITATIONS
+- Jewellery fabrication is not domestic retail consumption.
+- Import quantities are not equivalent to final domestic demand.
+- Other PGMs must not be counted as platinum.
+- Combined PGM resources are not platinum-only resources.
+- Imports and exports must be reconciled before calculating
+  domestic supply or import dependence.
+- No India-specific annual platinum recycling quantity is
+  established in this initial register.
+- No India-specific automotive, electronics or medical
+  platinum demand quantity is established here.
+- Automotive recycling projects and industrial recovery
+  processes do not establish actual annual recovery volumes.
+- The source URL for the government-supported automotive
+  catalyst recovery project returned 404 and remains unverified.
+- Fuel-cell electrocatalyst development does not establish
+  commercial platinum consumption.
+- Structural quality checks do not independently revalidate
+  the original publications.
+
+QUALITY CHECKS
+Passed: 11
+Failed: 0
+
+Overall status: PASS
+
+NEXT RESEARCH AREAS
+1. India automotive catalyst demand.
+2. India platinum jewellery exports and domestic retail.
+3. Platinum recycling and recovery.
+4. Platinum-specific imports and exports by HS code.
+5. Domestic exploration, resources and mine production.
+6. Hydrogen, fuel cells and industrial applications.
