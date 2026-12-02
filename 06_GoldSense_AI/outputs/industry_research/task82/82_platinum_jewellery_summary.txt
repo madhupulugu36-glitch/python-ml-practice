@@ -1,0 +1,97 @@
+TASK 82 - INDIA PLATINUM JEWELLERY TRADE & MARKET ANALYSIS
+==========================================================
+
+Report date: 2026-12-02
+
+CLASSIFICATION REGISTER
+-----------------------
+Candidate platinum jewellery HS codes: 6
+
+Codes:
+71131921, 71131922, 71131923, 71131924, 71131925, 71131929
+
+TRADE DATA
+----------
+Source:
+Official India TradeStat import/export portals.
+
+Portal observations:
+12 records (6 imports and 6 exports).
+
+Reporting periods:
+September 2025 (R)
+September 2026 (F)
+April-September 2025 (R)
+April-September 2026 (F)
+
+Quantities are retained in the portal-reported KG/KGS units.
+
+AGGREGATE QUANTITIES ACROSS SIX CANDIDATE CODES
+------------------------------------------------
+                 Sep-2025  Sep-2026  Apr-Sep-2025  Apr-Sep-2026
+Imports (KG)        27        50          165          3540
+Exports (KG)       155       159         1002         892
+Net imports (KG)   -128      -109         -837         2648
+
+Net imports = Imports - Exports.
+
+These totals cover only the six candidate HS codes.
+They are not a complete measure of India's platinum jewellery market.
+
+IMPORTANT DATA LIMITATIONS
+--------------------------
+1. HS 71131929 has an abbreviated TradeStat description:
+   OTHERS-OF-ARTCLS OF OTHR PRCS MTL W/N PLTD OR CLAD.
+   Its platinum-jewellery classification requires confirmation.
+
+2. For export HS 71131925, September quantity changes from
+   5 KG in 2025 to 0 KG in 2026.
+   The portal-displayed growth was 0%, but the quantity-based
+   calculation is -100%. This discrepancy is flagged.
+
+3. For import HS 71131922 and 71131925, the cumulative
+   2025 baseline is zero. Percentage growth is undefined.
+
+4. TradeStat observations were transcribed from portal results.
+   They have not been independently revalidated through a live
+   portal submission in this script.
+
+MARKET EVIDENCE
+---------------
+2025 platinum jewellery fabrication:
+280,000 ounces (as reported).
+
+Reported fabrication growth:
+4 percent.
+
+Reported domestic sales growth among PGI retail partners:
+10-15 percent.
+
+These measures have different scopes:
+- Fabrication is not domestic consumption.
+- Retail partner growth is not a nationwide retail measurement.
+- Imports are not automatically domestic demand.
+- Exports must be separated from imports.
+
+NITI AAYOG TRADE CATEGORY
+-------------------------
+HS 711319 covers jewellery of precious metals other than silver.
+It is an aggregate category and is not platinum-only.
+
+Do not report its trade values as platinum jewellery trade.
+
+QUALITY CHECKS
+--------------
+Passed: 14
+Failed: 0
+Overall: PASS
+
+LIMITATIONS
+-----------
+- Candidate HS classification requires further confirmation.
+- Trade figures cover only the six selected codes.
+- Fabrication and retail growth figures have different scopes.
+- No unsupported India-wide platinum jewellery consumption
+  estimate is calculated.
+- Structural checks do not independently revalidate
+  the original source publications.

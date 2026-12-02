@@ -1,0 +1,15 @@
+﻿Check,Status,Detail
+Six platinum jewellery HS codes recorded,PASS,Records found: 6
+All HS codes contain eight digits,PASS,All candidate codes contain eight digits.
+No duplicate HS codes,PASS,Each candidate HS code appears once.
+All records identify platinum jewellery,PASS,Candidate codes are classified for platinum jewellery research.
+Evidence IDs are unique,PASS,Evidence IDs checked.
+Evidence source names and URLs recorded,PASS,Every evidence record has a named source and URL.
+Aggregate precious-metal data clearly separated,PASS,NITI HS 711319 is not treated as platinum-only.
+Twelve trade observations recorded,PASS,Trade observations found: 12
+Six import and six export observations,PASS,Six imports and six exports recorded.
+No duplicate HS code and trade type,PASS,Each HS code has one import and one export record.
+All trade quantities are non-negative,PASS,All recorded import/export quantities are zero or positive.
+Trade units recorded as KG or KGS,PASS,Original TradeStat quantity units are preserved.
+Net imports arithmetic verified,PASS,Net imports equal imports minus exports for all six codes and four periods.
+Trade observations identified as user-transcribed,PASS,Values were transcribed from TradeStat portal results; independent live verification is not claimed.
